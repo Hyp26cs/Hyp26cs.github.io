@@ -50,7 +50,7 @@ TBD
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">WSDM 2027</div><img src='images/PMR.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Personalized Memory Rubrics: Learning What to Remember per User via Rubric-Guided Credit Assignment](https://www.ijcai.org/proceedings/2026/0128.pdf)
+[Personalized Memory Rubrics: Learning What to Remember per User via Rubric-Guided Credit Assignment](https://arxiv.org/pdf/2611.14017)
 
 **Yupeng Han**, Kai Zhang, Shuochen Liu, Ze Liu, Xianquan Wang, Zhihong Pan, Xiangyu Zhao, Qi Liu, Enhong Chen
 
