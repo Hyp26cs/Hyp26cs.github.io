@@ -19,7 +19,7 @@ redirect_from:
 
 My name is Yupeng Han (韩玉鹏). I am currently a joint Ph.D. student (since Sepetember 2026) majoring in Computer Science and Technology at University of Science and Technology of China [(USTC)](https://www.ustc.edu.cn/) and City University of Hong Kong [(CityU)](https://www.cityu.edu.hk/), advised by Prof. [Qi Liu](http://staff.ustc.edu.cn/~qiliuql/) (刘淇) & A/Res. [Kai Zhang](http://home.ustc.edu.cn/~sa517494/) (张凯) at [(State Key Laboratory of Cognitive Intelligence)](https://cogskl.iflytek.com/), and Prof. [Xiangyu Zhao](https://zhaoxyai.github.io/) at [(AML Lab)](https://aml-cityu.github.io/). Prior to this, I obtained my Bachelor’s degree in Computer Science and Technology from Nanjing University of Finance and Economics [(NUFE)](https://www.nufe.edu.cn/) in 2024.
 
-My research interest includes Multimodal Representation Learning, LLM Agents especially at Personalized Agent Memory and Agent Harness Evolution. I am fortunate to collaborate with researchers and have co-authored several papers presented at top-tier conferences, including NeurIPS, CVPR, EMNLP, WWW, IJCAI, WSDM, CIKM.
+My research interest includes Multimodal Representation Learning, LLM Agents especially at Personalized Agent Memory and Agent Harness Evolution. I am fortunate to collaborate with researchers and have co-authored several papers presented at top-tier conferences, including NeurIPS, ICLR, CVPR, EMNLP, WWW, IJCAI, WSDM, CIKM.
 
 
 # 🔥 News
@@ -117,6 +117,16 @@ Ze Liu, Kai Zhang, Xianquan Wang, Shuochen Liu, Jiaxian Yan, **Yupeng Han**, Qi 
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/impo.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[From Fact Overwriting to Causal Editing: Knowledge Evolution via On-Policy Self-Distillation](https://openreview.net/pdf?id=aIkHSqxEGa)
+
+Shuaike Li, Xianquan Wang, Kai Zhang, Jiachen Liu, Shengpeng Mo, **Yupeng Han**, Jiaye Lin
+
+</div>
+</div>
+
 # 📚 Academic Services
 - **Conference Program Committee / Reviewer**: WWW 2027 (Long Paper), ARR 2026 (Oct), WSDM 2027.
 - **Journal Reviewer**: ACM TIST.
@@ -137,6 +147,6 @@ Ze Liu, Kai Zhang, Xianquan Wang, Shuochen Liu, Jiaxian Yan, **Yupeng Han**, Qi 
 # 💬 Invited Talks
 TBD
 # 💻 Internships
-- 2026.8 - present, LongCat Interaction, Meituan, Research Intern.
+- 2026.8 - present, LongCat Team, Meituan, Research Intern.
 - 2026.2 - 2026.6, Ling Team, Ant Group, Research Intern.
 - 2025.12 - 2026.2, JD.com, Research Intern. 
